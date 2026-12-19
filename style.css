@@ -110,7 +110,7 @@ img {
     margin-top: -100px;
     padding: 240px 0;
 
-    background-image: url(/image/welcome-bg.jpg);
+    background-image: url(./image/welcome-bg.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: -70% center;
@@ -294,19 +294,19 @@ img {
 }
 
 .card_queen{
-    background: url(/image/product-1.jpg);
+    background: url(./image/product-1.jpg);
 }
 
 .pizza_hut{
-    background: url(/image/product-2.jpg);
+    background: url(./image/product-2.jpg);
 }
 
 .burger_king{
-    background: url(/image/product-3.jpg);
+    background: url(./image/product-3.jpg);
 }
 
 .papa{
-    background: url(/image/product-4.jpg);
+    background: url(./image/product-4.jpg);
 }
 
 
@@ -333,7 +333,7 @@ img {
 }
 
 .feedback__text::before {
-    content: url(/image/icons/quote.svg);
+    content: url(./image/icons/quote.svg);
 }
 .feedback__desc {
     margin: 30px 0;
